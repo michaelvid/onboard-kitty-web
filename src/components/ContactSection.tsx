@@ -71,7 +71,7 @@ export default function ContactSection() {
               </div>
               
               <div className="pt-2 flex items-center justify-between">
-                <p className="text-xs text-muted-text max-w-xs">Please do not include sensitive banking or personal financial information in this form.{" "}<a href="https://www.vidyakin.fyi/privacy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink">Privacy policy</a></p>
+                <p className="text-xs text-muted-text max-w-xs">Please do not include sensitive banking or personal financial information in this form.{" "}<a href="https://www.vidyakin.fyi/privacy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink">Privacy policy</a>{" · "}<a href="https://www.vidyakin.fyi/offer" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ink">Public Offer</a></p>
                 <button type="submit" id="demo-form" className="bg-primary hover:bg-slate-800 text-white px-6 py-2.5 rounded-md font-medium flex items-center gap-2 transition-colors">
                   Submit <Send className="w-4 h-4" />
                 </button>

@@ -38,9 +38,9 @@ export default function Home() {
             <span className="font-semibold text-white">OnboardKitty</span>
           </div>
           <p>© {new Date().getFullYear()} OnboardKitty. All rights reserved. Agentic AI for Banking Onboarding.</p>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-4">
             <a href="https://www.vidyakin.fyi/privacy" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Privacy policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms</a>
+            <a href="https://www.vidyakin.fyi/offer" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Public Offer</a>
           </div>
         </div>
       </footer>
