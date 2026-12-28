@@ -39,7 +39,7 @@ export default function Home() {
           </div>
           <p>© {new Date().getFullYear()} OnboardKitty. All rights reserved. Agentic AI for Banking Onboarding.</p>
           <div className="flex gap-4">
-            <a href="#" className="hover:text-white transition-colors">Privacy</a>
+            <a href="https://www.vidyakin.fyi/privacy" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Privacy policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms</a>
           </div>
         </div>
